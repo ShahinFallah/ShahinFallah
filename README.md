@@ -13,7 +13,7 @@ Deepening my knowledge of Next.js and exploring its ecosystem and related librar
 
 - **Frameworks & Libraries:** React, Next.js 
 - **State Management:** Redux, Redux Toolkit, RTK Query, React Query, Zustand  
-- **UI & Styling:** ShadCN, Tailwind CSS, Framer Motion  
+- **UI & Styling:** ShadCN, Material UI, Tailwind CSS, Framer Motion  
 - **Forms & Validation:** React Hook Form, Zod  
 - **Languages:** JavaScript, TypeScript  
 - **Networking:** Axios  
