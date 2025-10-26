@@ -16,4 +16,4 @@ Deepening my knowledge of Next.js and exploring its ecosystem and related librar
 - **UI & Styling:** ShadCN, Material UI, Tailwind CSS, Framer Motion  
 - **Forms & Validation:** React Hook Form, Zod  
 - **Languages:** JavaScript, TypeScript  
-- **Networking:** Axios  
+- **Networking:** Axios, RTK query, ky
